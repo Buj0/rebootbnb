@@ -23,7 +23,14 @@ export default function Home() {
           </a>
         </div>
 
-        <video className="logo-sct1" autoPlay loop muted playsInline>
+        <video
+          className="logo-sct1"
+          autoPlay
+          loop
+          muted // ky është kyçi për autoplay në mobile
+          playsInline // iOS nuk e lejon fullscreen autoplay pa këtë
+          preload="auto"
+        >
           <source src={logoVideo} type="video/webm" />
           Your browser does not support the video tag.
         </video>
@@ -106,10 +113,9 @@ export default function Home() {
               </div>
             </a>
 
-              <div className="phase">
-                <p className="phase-title">How It Works</p>
-              </div>
-
+            <div className="phase">
+              <p className="phase-title">How It Works</p>
+            </div>
           </div>
 
           <div className="phase-content2">
